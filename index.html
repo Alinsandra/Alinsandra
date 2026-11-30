@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alinsandra Lorn — Solution Designer & Power BI Developer</title>
+  <meta name="description" content="Portfolio of Alinsandra Lorn: Power BI dashboards, SQL, Python pipelines and Excel automation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" data-cursor="hover">Alinsandra<span>®</span></a>
+    <nav>
+      <a href="#projects" data-cursor="hover">Work</a>
+      <a href="#about" data-cursor="hover">About</a>
+      <a href="#experience" data-cursor="hover">Experience</a>
+      <a href="#contact" data-cursor="hover">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">Solution Designer · Power BI Developer · San Angelo, TX</p>
+      <h1 class="giant">
+        <span class="line"><span>Alinsandra</span></span>
+        <span class="line"><span>Lorn<i>.</i></span></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="lead">While others patch symptoms, I trace data problems back to their source. I build <em id="typed"></em><span class="caret">|</span></p>
+        <a class="round" href="#projects" data-cursor="hover">Scroll<br />↓</a>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Power BI</span><span>SQL</span><span>Python</span><span>DAX</span><span>Excel</span><span>ETL</span><span>VBA</span><span>Power Query</span>
+        <span>Power BI</span><span>SQL</span><span>Python</span><span>DAX</span><span>Excel</span><span>ETL</span><span>VBA</span><span>Power Query</span>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title reveal">Selected <em>work</em></h2>
+
+      <article class="project reveal" data-cursor="view" style="--tint:#e9e4ff">
+        <div class="meta">
+          <span class="idx">01</span>
+          <h3>Revenue Reporting Dashboards</h3>
+          <p>A suite of Power BI dashboards tracking billing revenue, with drillthrough pages, denial tracking and date-filtered bookmarks. Row-level reconciliation in Excel validated the numbers and resolved a <strong>significant payment gap</strong>.</p>
+          <ul class="tags"><li>Power BI</li><li>DAX</li><li>MariaDB</li><li>Excel</li></ul>
+        </div>
+        <div class="visual"><b>BI</b><span class="shape s1"></span><span class="shape s2"></span></div>
+      </article>
+
+      <article class="project reveal flip" data-cursor="view" style="--tint:#d9f3ea">
+        <div class="meta">
+          <span class="idx">02</span>
+          <h3>Data Pipeline &amp; Monthly Snapshot</h3>
+          <p>A monthly snapshot table of about <strong>1,800 records</strong> with rolling-window logic, plus a nightly Python ETL job packaged with PyInstaller and deployed through Git.</p>
+          <ul class="tags"><li>Python</li><li>MySQL</li><li>pandas</li><li>Task Scheduler</li></ul>
+        </div>
+        <div class="visual"><b>ETL</b><span class="shape s1"></span><span class="shape s2"></span></div>
+      </article>
+
+      <article class="project reveal" data-cursor="view" style="--tint:#ffe8d6">
+        <div class="meta">
+          <span class="idx">03</span>
+          <h3>From Manual CSVs to a Live API</h3>
+          <p>Moved a client's data source from hand-uploaded SharePoint CSVs to a live API in Power Query M, cutting refresh time from <strong>1 hour to 5 minutes</strong>.</p>
+          <ul class="tags"><li>Power Query M</li><li>REST API</li><li>SharePoint</li></ul>
+        </div>
+        <div class="visual"><b>API</b><span class="shape s1"></span><span class="shape s2"></span></div>
+      </article>
+
+      <article class="project reveal flip" data-cursor="view" style="--tint:#dcebff">
+        <div class="meta">
+          <span class="idx">04</span>
+          <h3>Excel CRM Template</h3>
+          <p>A freelance product with <strong>8 linked sheets</strong> covering lead to closed deal, an auto-updating KPI dashboard and editable dropdowns so anyone can adapt it to their industry.</p>
+          <ul class="tags"><li>Excel</li><li>INDEX/MATCH</li><li>SUMIFS</li><li>Data validation</li></ul>
+        </div>
+        <div class="visual"><b>CRM</b><span class="shape s1"></span><span class="shape s2"></span></div>
+      </article>
+
+      <article class="project reveal" data-cursor="view" style="--tint:#fde2ee">
+        <div class="meta">
+          <span class="idx">05</span>
+          <h3>Student Dropout Prediction</h3>
+          <p>Machine-learning models trained on <strong>4,424 student records</strong>. The strongest predictors were GPA, parental education and the unemployment rate.</p>
+          <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>XGBoost</li><li>Random Forest</li></ul>
+        </div>
+        <div class="visual"><b>ML</b><span class="shape s1"></span><span class="shape s2"></span></div>
+      </article>
+
+      <article class="project reveal flip" data-cursor="view" style="--tint:#f1f0c8">
+        <div class="meta">
+          <span class="idx">06</span>
+          <h3>One-Click 33-Tab Importer</h3>
+          <p>A VBA macro workbook that imports a <strong>33-tab monthly file</strong> with one click, with duplicate protection and an import log.</p>
+          <ul class="tags"><li>VBA</li><li>Excel</li><li>Automation</li></ul>
+        </div>
+        <div class="visual"><b>VBA</b><span class="shape s1"></span><span class="shape s2"></span></div>
+      </article>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <h2 class="section-title reveal">I trace data problems <em>back to the source.</em></h2>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>I'm a Solution Designer at Intellivega, where I design Power BI dashboards, write the SQL behind them and maintain the Python pipelines that keep the data flowing.</p>
+          <p>When a report "looks wrong", I follow the numbers back through queries, scripts and spreadsheets until I find the real cause. One of those hunts uncovered a significant payment gap that had gone unnoticed.</p>
+          <p>I hold a Master's in Business Data Science and Analysis from Angelo State University and also take on freelance Excel work.</p>
+        </div>
+        <div class="skill-list">
+          <div><h4>Languages &amp; BI</h4><p>Python · SQL · DAX · Power BI · Power Query M · Excel · VBA · Apps Script</p></div>
+          <div><h4>Databases &amp; Libraries</h4><p>MariaDB · MySQL · DBeaver · Pandas · NumPy · Scikit-learn · PyInstaller</p></div>
+          <div><h4>Tools &amp; Platforms</h4><p>REST APIs · Git · GitHub · ETL · Task Scheduler · Google Sheets · SharePoint · AWS</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <h2 class="section-title reveal">Experience <em>&amp; education</em></h2>
+      <ol class="rows">
+        <li class="reveal" data-cursor="hover">
+          <span class="when">2026 — Now</span>
+          <div><h3>Solution Designer</h3><p>Intellivega · Power BI, SQL, Python ETL and Excel / Sheets automation for clients across finance, sales, equipment rental and more.</p></div>
+        </li>
+        <li class="reveal" data-cursor="hover">
+          <span class="when">2025</span>
+          <div><h3>Career Center for Professional Development</h3><p>Angelo State University · Connected faculty with 20+ employers to create internship, mentorship and job opportunities.</p></div>
+        </li>
+        <li class="reveal" data-cursor="hover">
+          <span class="when">2024</span>
+          <div><h3>Procurement Agent Intern</h3><p>U.S. Embassy, Phnom Penh · Analyzed procurement and financial data across 15+ vendors to evaluate pricing trends and vendor performance.</p></div>
+        </li>
+        <li class="reveal" data-cursor="hover">
+          <span class="when">2025</span>
+          <div><h3>M.S. Business Data Science &amp; Analysis</h3><p>Angelo State University · Also Paragon International University (2020–2024) and The Complete Power BI Practical Course, Udemy.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <p class="eyebrow reveal">Have a messy dataset or a dashboard that "looks wrong"?</p>
+      <a class="mega magnetic reveal" href="mailto:alinsandralorn@gmail.com" data-cursor="hover">Let's talk<span>↗</span></a>
+      <p class="reveal mail">alinsandralorn@gmail.com</p>
+      <div class="social reveal">
+        <a href="https://www.linkedin.com/" data-cursor="hover">LinkedIn</a>
+        <a href="https://github.com/" data-cursor="hover">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Alinsandra Lorn</span><span>San Angelo, TX</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
