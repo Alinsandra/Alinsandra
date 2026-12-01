@@ -43,7 +43,8 @@ em { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 40
   position: fixed; top: 0; left: 0; right: 0; z-index: 50;
   display: flex; justify-content: space-between; align-items: center;
   padding: 1.3rem clamp(1.25rem, 4vw, 3rem);
-  mix-blend-mode: difference; color: #fff;
+  color: var(--text); border-bottom: 1px solid transparent;
+  transition: background-color .35s, border-color .35s, padding .35s var(--ease);
 }
 .logo { font-weight: 700; letter-spacing: -.02em; font-size: 1.15rem; }
 .logo span { font-weight: 400; margin-left: 2px; }
@@ -64,20 +65,13 @@ section { padding: 5rem 0 1.5rem; }
 .giant .line:nth-child(2) span { animation-delay: .12s; }
 .giant i { font-style: normal; color: var(--accent); }
 @keyframes rise { to { transform: none; } }
-.hero-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.hero-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; padding-top: .5rem; }
 .lead { max-width: 520px; font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.35; }
 .lead em { color: var(--accent); font-size: 1.15em; }
 .caret { color: var(--accent); animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 .round { flex-shrink: 0; display: grid; place-items: center; width: 76px; height: 76px; border: 1px solid var(--text); border-radius: 50%; text-align: center; font-size: .85rem; transition: background .35s, color .35s, transform .35s var(--ease); }
 .round:hover { background: var(--text); color: var(--bg); transform: rotate(-12deg); }
-
-/* Marquee */
-.marquee { overflow: hidden; border-block: 1px solid var(--text); margin: 2rem calc(-1 * clamp(1.25rem, 4vw, 3rem)) 0; padding: 1rem 0; }
-.track { display: flex; gap: 3rem; width: max-content; animation: slide 28s linear infinite; }
-.track span { font-size: clamp(1.1rem, 2vw, 1.6rem); font-weight: 700; letter-spacing: -.03em; white-space: nowrap; }
-.track span::after { content: "✦"; margin-left: 3rem; color: var(--accent); font-weight: 400; }
-@keyframes slide { to { transform: translateX(-50%); } }
 
 /* Section titles */
 .section-title { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.05; letter-spacing: -.04em; font-weight: 700; margin-bottom: 2.5rem; max-width: 22ch; }
@@ -154,7 +148,7 @@ footer { display: flex; justify-content: space-between; padding: 1.5rem clamp(1.
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .giant .line span { transform: none; animation: none; }
-  .track, .caret { animation: none; }
+  .caret { animation: none; }
 }
 
 /* Compact, expandable projects and experience */
@@ -233,3 +227,14 @@ html[data-theme="dark"] .rows li:hover { background: rgba(139,115,255,.08); }
 html[data-theme="dark"] .theme-toggle .i-sun { display: block; }
 html[data-theme="dark"] .theme-toggle .i-moon { display: none; }
 .nav nav { align-items: center; }
+
+footer a { color: var(--text); border-bottom: 1px solid var(--text); transition: color .3s, border-color .3s; }
+footer a:hover { color: var(--accent); border-color: var(--accent); }
+
+/* Header gets a background once you scroll */
+.nav.scrolled {
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom-color: var(--line);
+  padding-top: .8rem; padding-bottom: .8rem;
+}

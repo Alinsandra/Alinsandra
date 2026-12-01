@@ -24,7 +24,9 @@ document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
 // 3. Scroll progress bar
 const bar = document.getElementById("progress");
+const nav = document.querySelector(".nav");
 function onScroll() {
+  nav.classList.toggle("scrolled", window.scrollY > 20);
   const max = document.documentElement.scrollHeight - window.innerHeight;
   bar.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
 }
