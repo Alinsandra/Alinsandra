@@ -17,7 +17,7 @@
   <header class="nav">
     <a href="#top" class="logo" data-cursor="hover">Alinsandra<span>®</span></a>
     <nav>
-      <a href="#projects" data-cursor="hover">Work</a>
+      <a href="#projects" data-cursor="hover">Projects</a>
       <a href="#about" data-cursor="hover">About</a>
       <a href="#experience" data-cursor="hover">Experience</a>
       <a href="#contact" data-cursor="hover">Contact</a>
@@ -48,67 +48,33 @@
 
     <!-- PROJECTS -->
     <section id="projects">
-      <h2 class="section-title reveal">Selected <em>work</em></h2>
-
-      <article class="project reveal" data-cursor="view" style="--tint:#e9e4ff">
-        <div class="meta">
-          <span class="idx">01</span>
-          <h3>Revenue Reporting Dashboards</h3>
-          <p>A suite of Power BI dashboards tracking billing revenue, with drillthrough pages, denial tracking and date-filtered bookmarks. Row-level reconciliation in Excel validated the numbers and resolved a <strong>significant payment gap</strong>.</p>
-          <ul class="tags"><li>Power BI</li><li>DAX</li><li>MariaDB</li><li>Excel</li></ul>
-        </div>
-        <div class="visual"><b>BI</b><span class="shape s1"></span><span class="shape s2"></span></div>
-      </article>
-
-      <article class="project reveal flip" data-cursor="view" style="--tint:#d9f3ea">
-        <div class="meta">
-          <span class="idx">02</span>
-          <h3>Data Pipeline &amp; Monthly Snapshot</h3>
-          <p>A monthly snapshot table of about <strong>1,800 records</strong> with rolling-window logic, plus a nightly Python ETL job packaged with PyInstaller and deployed through Git.</p>
-          <ul class="tags"><li>Python</li><li>MySQL</li><li>pandas</li><li>Task Scheduler</li></ul>
-        </div>
-        <div class="visual"><b>ETL</b><span class="shape s1"></span><span class="shape s2"></span></div>
-      </article>
-
-      <article class="project reveal" data-cursor="view" style="--tint:#ffe8d6">
-        <div class="meta">
-          <span class="idx">03</span>
-          <h3>From Manual CSVs to a Live API</h3>
-          <p>Moved a client's data source from hand-uploaded SharePoint CSVs to a live API in Power Query M, cutting refresh time from <strong>1 hour to 5 minutes</strong>.</p>
-          <ul class="tags"><li>Power Query M</li><li>REST API</li><li>SharePoint</li></ul>
-        </div>
-        <div class="visual"><b>API</b><span class="shape s1"></span><span class="shape s2"></span></div>
-      </article>
-
-      <article class="project reveal flip" data-cursor="view" style="--tint:#dcebff">
-        <div class="meta">
-          <span class="idx">04</span>
-          <h3>Excel CRM Template</h3>
-          <p>A freelance product with <strong>8 linked sheets</strong> covering lead to closed deal, an auto-updating KPI dashboard and editable dropdowns so anyone can adapt it to their industry.</p>
-          <ul class="tags"><li>Excel</li><li>INDEX/MATCH</li><li>SUMIFS</li><li>Data validation</li></ul>
-        </div>
-        <div class="visual"><b>CRM</b><span class="shape s1"></span><span class="shape s2"></span></div>
-      </article>
-
-      <article class="project reveal" data-cursor="view" style="--tint:#fde2ee">
-        <div class="meta">
-          <span class="idx">05</span>
-          <h3>Student Dropout Prediction</h3>
-          <p>Machine-learning models trained on <strong>4,424 student records</strong>. The strongest predictors were GPA, parental education and the unemployment rate.</p>
-          <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>XGBoost</li><li>Random Forest</li></ul>
-        </div>
-        <div class="visual"><b>ML</b><span class="shape s1"></span><span class="shape s2"></span></div>
-      </article>
-
-      <article class="project reveal flip" data-cursor="view" style="--tint:#f1f0c8">
-        <div class="meta">
-          <span class="idx">06</span>
-          <h3>One-Click 33-Tab Importer</h3>
-          <p>A VBA macro workbook that imports a <strong>33-tab monthly file</strong> with one click, with duplicate protection and an import log.</p>
-          <ul class="tags"><li>VBA</li><li>Excel</li><li>Automation</li></ul>
-        </div>
-        <div class="visual"><b>VBA</b><span class="shape s1"></span><span class="shape s2"></span></div>
-      </article>
+      <h2 class="section-title reveal"><em>Projects</em></h2>
+      <div class="pgrid reveal">
+        <details class="pcard" style="--tint:#e9e4ff">
+          <summary data-cursor="hover"><span class="chip">BI</span><span class="ptitle">Revenue Reporting Dashboards</span><span class="plus">+</span></summary>
+          <div class="pbody"><p>A suite of Power BI dashboards tracking billing revenue, with drillthrough pages, denial tracking and date-filtered bookmarks. Row-level reconciliation in Excel validated the numbers and resolved a <strong>significant payment gap</strong>.</p><ul class="tags"><li>Power BI</li><li>DAX</li><li>MariaDB</li><li>Excel</li></ul></div>
+        </details>
+        <details class="pcard" style="--tint:#d9f3ea">
+          <summary data-cursor="hover"><span class="chip">ETL</span><span class="ptitle">Data Pipeline &amp; Monthly Snapshot</span><span class="plus">+</span></summary>
+          <div class="pbody"><p>A monthly snapshot table of about <strong>1,800 records</strong> with rolling-window logic, plus a nightly Python ETL job packaged with PyInstaller and deployed through Git.</p><ul class="tags"><li>Python</li><li>MySQL</li><li>pandas</li><li>Task Scheduler</li></ul></div>
+        </details>
+        <details class="pcard" style="--tint:#ffe8d6">
+          <summary data-cursor="hover"><span class="chip">API</span><span class="ptitle">From Manual CSVs to a Live API</span><span class="plus">+</span></summary>
+          <div class="pbody"><p>Moved a client's data source from hand-uploaded SharePoint CSVs to a live API in Power Query M, cutting refresh time from <strong>1 hour to 5 minutes</strong>.</p><ul class="tags"><li>Power Query M</li><li>REST API</li><li>SharePoint</li></ul></div>
+        </details>
+        <details class="pcard" style="--tint:#dcebff">
+          <summary data-cursor="hover"><span class="chip">CRM</span><span class="ptitle">Excel CRM Template</span><span class="plus">+</span></summary>
+          <div class="pbody"><p>A freelance product with <strong>8 linked sheets</strong> covering lead to closed deal, an auto-updating KPI dashboard and editable dropdowns so anyone can adapt it to their industry.</p><ul class="tags"><li>Excel</li><li>INDEX/MATCH</li><li>SUMIFS</li><li>Data validation</li></ul></div>
+        </details>
+        <details class="pcard" style="--tint:#fde2ee">
+          <summary data-cursor="hover"><span class="chip">ML</span><span class="ptitle">Student Dropout Prediction</span><span class="plus">+</span></summary>
+          <div class="pbody"><p>Machine-learning models trained on <strong>4,424 student records</strong>. The strongest predictors were GPA, parental education and the unemployment rate.</p><ul class="tags"><li>Python</li><li>Scikit-learn</li><li>XGBoost</li><li>Random Forest</li></ul></div>
+        </details>
+        <details class="pcard" style="--tint:#f1f0c8">
+          <summary data-cursor="hover"><span class="chip">VBA</span><span class="ptitle">One-Click 33-Tab Importer</span><span class="plus">+</span></summary>
+          <div class="pbody"><p>A VBA macro workbook that imports a <strong>33-tab monthly file</strong> with one click, with duplicate protection and an import log.</p><ul class="tags"><li>VBA</li><li>Excel</li><li>Automation</li></ul></div>
+        </details>
+      </div>
     </section>
 
     <!-- ABOUT -->
@@ -131,36 +97,36 @@
     <!-- EXPERIENCE -->
     <section id="experience">
       <h2 class="section-title reveal">Experience <em>&amp; education</em></h2>
-      <ol class="rows">
-        <li class="reveal" data-cursor="hover">
-          <span class="when">2026 — Now</span>
-          <div><h3>Solution Designer</h3><p>Intellivega · Design interactive dashboards and reports, write complex database queries, build automated data pipelines, create Excel and Google Sheets solutions, and integrate external APIs. Explain technical findings clearly to non-technical stakeholders across multiple client projects in finance, sales and operations.</p></div>
-        </li>
-        <li class="reveal" data-cursor="hover">
-          <span class="when">2025</span>
-          <div><h3>Career Center for Professional Development</h3><p>Angelo State University · Connected faculty with 20+ employers to create internship, mentorship and job opportunities, and helped plan employer outreach, student workshops and networking events.</p></div>
-        </li>
-        <li class="reveal" data-cursor="hover">
-          <span class="when">2025</span>
-          <div><h3>HSI-STEM Grant Director's Assistant</h3><p>Angelo State University · Supported strategic initiatives aimed at improving student graduation rates, and ran surveys and SWOT analyses comparing the university with peer institutions.</p></div>
-        </li>
-        <li class="reveal" data-cursor="hover">
-          <span class="when">2024</span>
-          <div><h3>Procurement Agent Intern</h3><p>U.S. Embassy, Phnom Penh · Analyzed procurement and financial data across 15+ vendors to evaluate pricing trends and vendor performance.</p></div>
-        </li>
-        <li class="reveal" data-cursor="hover">
-          <span class="when">2023</span>
-          <div><h3>Human Resources Intern</h3><p>Eternity Title Company · Supported recruiting and onboarding, drafted HR communications, and introduced Bitrix24 to streamline work management.</p></div>
-        </li>
-        <li class="reveal" data-cursor="hover">
-          <span class="when">2022</span>
-          <div><h3>Administrative Assistant</h3><p>Cambodia · Helped develop website content and supported HR with document organization, data entry and policy communication.</p></div>
-        </li>
-        <li class="reveal" data-cursor="hover">
-          <span class="when">2025</span>
-          <div><h3>M.S. Business Data Science &amp; Analysis</h3><p>Angelo State University · Also Paragon International University (2020–2024) and The Complete Power BI Practical Course, Udemy.</p></div>
-        </li>
-      </ol>
+      <div class="xlist reveal">
+        <details class="xrow" open>
+          <summary data-cursor="hover"><span class="when">2026 — Now</span><span class="xtitle">Solution Designer<span class="org">Intellivega</span></span><span class="plus">+</span></summary>
+          <p>Design interactive dashboards and reports, write complex database queries, build automated data pipelines, create Excel and Google Sheets solutions, and integrate external APIs. Explain technical findings clearly to non-technical stakeholders across multiple client projects in finance, sales and operations.</p>
+        </details>
+        <details class="xrow">
+          <summary data-cursor="hover"><span class="when">2025</span><span class="xtitle">Career Center for Professional Development<span class="org">Angelo State University</span></span><span class="plus">+</span></summary>
+          <p>Connected faculty with 20+ employers to create internship, mentorship and job opportunities, and helped plan employer outreach, student workshops and networking events.</p>
+        </details>
+        <details class="xrow">
+          <summary data-cursor="hover"><span class="when">2025</span><span class="xtitle">HSI-STEM Grant Director's Assistant<span class="org">Angelo State University</span></span><span class="plus">+</span></summary>
+          <p>Supported strategic initiatives aimed at improving student graduation rates, and ran surveys and SWOT analyses comparing the university with peer institutions.</p>
+        </details>
+        <details class="xrow">
+          <summary data-cursor="hover"><span class="when">2024</span><span class="xtitle">Procurement Agent Intern<span class="org">U.S. Embassy, Phnom Penh</span></span><span class="plus">+</span></summary>
+          <p>Analyzed procurement and financial data across 15+ vendors to evaluate pricing trends and vendor performance.</p>
+        </details>
+        <details class="xrow">
+          <summary data-cursor="hover"><span class="when">2023</span><span class="xtitle">Human Resources Intern<span class="org">Eternity Title Company</span></span><span class="plus">+</span></summary>
+          <p>Supported recruiting and onboarding, drafted HR communications, and introduced Bitrix24 to streamline work management.</p>
+        </details>
+        <details class="xrow">
+          <summary data-cursor="hover"><span class="when">2022</span><span class="xtitle">Administrative Assistant<span class="org">Cambodia</span></span><span class="plus">+</span></summary>
+          <p>Helped develop website content and supported HR with document organization, data entry and policy communication.</p>
+        </details>
+        <details class="xrow">
+          <summary data-cursor="hover"><span class="when">2025</span><span class="xtitle">M.S. Business Data Science &amp; Analysis<span class="org">Angelo State University</span></span><span class="plus">+</span></summary>
+          <p>Also Paragon International University (2020–2024) and The Complete Power BI Practical Course, Udemy.</p>
+        </details>
+      </div>
     </section>
 
     <!-- CONTACT -->
