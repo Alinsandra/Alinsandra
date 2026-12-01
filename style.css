@@ -238,3 +238,5 @@ footer a:hover { color: var(--accent); border-color: var(--accent); }
   border-bottom-color: var(--line);
   padding-top: .8rem; padding-bottom: .8rem;
 }
+
+.subhead { font-family: "JetBrains Mono", monospace; font-size: .8rem; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 2.5rem 0 .8rem; }
