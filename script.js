@@ -66,4 +66,12 @@ if (window.matchMedia("(hover: hover) and (pointer: fine)").matches && !reduceMo
   });
 }
 
+// Light / dark mode toggle (remembers the choice)
+const themeBtn = document.getElementById("themeToggle");
+themeBtn.addEventListener("click", () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+
 document.getElementById("year").textContent = new Date().getFullYear();
