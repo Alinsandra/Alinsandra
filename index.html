@@ -18,6 +18,7 @@
   <header class="nav">
     <a href="#top" class="logo" data-cursor="hover">Alinsandra<span>®</span></a>
     <nav>
+      <a href="#skills" data-cursor="hover">Skills</a>
       <a href="#projects" data-cursor="hover">Projects</a>
       <a href="#experience" data-cursor="hover">Experience</a>
       <a href="#education" data-cursor="hover">Education</a>
@@ -48,12 +49,44 @@
     </section>
 
     <!-- PROJECTS -->
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title reveal"><em>Skills</em></h2>
+      <div class="skills-grid reveal">
+        <div class="sgroup">
+          <h3>Languages &amp; BI</h3>
+          <ul class="tags big"><li>Python</li><li>SQL</li><li>DAX</li><li>Power BI</li><li>Power Query M</li><li>Excel</li><li>VBA</li><li>Apps Script</li></ul>
+        </div>
+        <div class="sgroup">
+          <h3>Databases &amp; Libraries</h3>
+          <ul class="tags big"><li>MariaDB</li><li>MySQL</li><li>DBeaver</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>PyInstaller</li></ul>
+        </div>
+        <div class="sgroup">
+          <h3>Tools &amp; Platforms</h3>
+          <ul class="tags big"><li>REST APIs</li><li>Git</li><li>GitHub</li><li>ETL</li><li>Task Scheduler</li><li>Google Sheets</li><li>SharePoint</li><li>AWS</li></ul>
+        </div>
+      </div>
+    </section>
+
     <section id="projects">
       <h2 class="section-title reveal"><em>Projects</em></h2>
       <div class="pgrid reveal">
         <details class="pcard" style="--tint:#e9e4ff">
           <summary data-cursor="hover"><span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M11 20V5M17 20v-9M3 20h18"/></svg></span><span class="ptitle">Revenue Reporting Dashboards</span><span class="plus">+</span></summary>
           <div class="pbody"><p>A suite of Power BI dashboards tracking billing revenue, with drillthrough pages, denial tracking and date-filtered bookmarks. Row-level reconciliation in Excel validated the numbers and resolved a <strong>significant payment gap</strong>.</p><ul class="tags"><li>Power BI</li><li>DAX</li><li>MariaDB</li><li>Excel</li></ul></div>
+        </details>
+        <details class="pcard" style="--tint:#e3f4d7">
+          <summary data-cursor="hover"><span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></span><span class="ptitle">Sales Reporting Fix in Google Sheets</span><span class="plus">+</span></summary>
+          <div class="pbody">
+            <p><strong>Problem:</strong> a Rep Performance Report and a Management Report showed different sales totals and counts for the same salesperson, and nobody knew why.</p>
+            <ul class="bul">
+              <li><strong>Compared the formulas</strong> side by side: where the data came from, which columns were shown and how each filtered.</li>
+              <li><strong>Found the cause:</strong> the two reports intentionally exclude different sets of sales, so the numbers were never meant to match exactly.</li>
+              <li><strong>Fixed the formulas:</strong> rewrote both so each follows its own rule in one place, with totals and counts built from the same rows.</li>
+            </ul>
+            <p><strong>Result:</strong> both reports now follow clear, written rules, and the few places where they can still differ are documented.</p>
+            <ul class="tags"><li>Google Sheets</li><li>LET</li><li>QUERY</li><li>SUMIFS</li><li>COUNTIFS</li></ul>
+          </div>
         </details>
         <details class="pcard" style="--tint:#d9f3ea">
           <summary data-cursor="hover"><span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/></svg></span><span class="ptitle">Data Pipeline &amp; Monthly Snapshot</span><span class="plus">+</span></summary>
@@ -95,9 +128,22 @@
           <p>Supported strategic initiatives aimed at improving student graduation rates, and ran surveys and SWOT analyses comparing the university with peer institutions.</p>
         </details>
         <details class="xrow">
-          <summary data-cursor="hover"><span class="when">2024</span><span class="xtitle">Procurement Agent Intern<span class="org">U.S. Embassy, Phnom Penh</span></span><span class="plus">+</span></summary>
-          <p>Analyzed procurement and financial data across 15+ vendors to evaluate pricing trends and vendor performance.</p>
+          <summary data-cursor="hover"><span class="when">Jan – May 2024</span><span class="xtitle">Procurement Agent Intern<span class="org">U.S. Embassy, Phnom Penh</span></span><span class="plus">+</span></summary>
+          <div class="xbody">
+            <p>Interned with the embassy's procurement team, working alongside other interns to help keep purchasing running smoothly.</p>
+            <ul class="bul">
+              <li><strong>Working with clients:</strong> handled requests professionally and made sure people got what they needed.</li>
+              <li><strong>Pricing:</strong> compared vendor pricing and looked at trends across 15+ vendors to understand what a fair price looks like.</li>
+              <li><strong>Communicating with overseas vendors:</strong> practiced clear, professional communication across time zones and cultures.</li>
+              <li><strong>Coordinating with other sections:</strong> worked with other departments so requests, approvals and orders moved through without delays.</li>
+            </ul>
+            <p class="take"><strong>Takeaway:</strong> good procurement depends as much on communication and teamwork as on numbers. That mindset carries into my data work today: I make sure the right people have the right information at the right time.</p>
+          </div>
         </details>
+      </div>
+      <details class="more reveal">
+        <summary data-cursor="hover"><span>Earlier roles &amp; volunteering</span><span class="plus">+</span></summary>
+        <div class="xlist">
         <details class="xrow">
           <summary data-cursor="hover"><span class="when">Aug – Nov 2023</span><span class="xtitle">Managing Director's Assistant, Human Resources<span class="org">Eternity Title Real Estate</span></span><span class="plus">+</span></summary>
           <p>Handled job descriptions and requisitions, and trained new employees. Earlier in the role, supported recruiting and onboarding and introduced Bitrix24 to streamline work management.</p>
@@ -106,9 +152,9 @@
           <summary data-cursor="hover"><span class="when">Aug – Nov 2022</span><span class="xtitle">Human Resources Assistant<span class="org">Dr. Sophia Derma</span></span><span class="plus">+</span></summary>
           <p>Handled internal employee issues, managed office stock, processed employee paychecks and SOPs, and planned a team-building trip.</p>
         </details>
-      </div>
-      <h3 class="subhead reveal">Volunteering</h3>
-      <div class="xlist reveal">
+        </div>
+        <h3 class="subhead">Volunteering</h3>
+        <div class="xlist">
         <details class="xrow">
           <summary data-cursor="hover"><span class="when">May 2023</span><span class="xtitle">SEA Games Cambodia 2023<span class="org">Volunteer · Liaison Officer, Indonesia Billiard Sport Team</span></span><span class="plus">+</span></summary>
           <p>Managed team officials and players for their competitions, and helped with venue facilities and transportation.</p>
@@ -121,7 +167,8 @@
           <summary data-cursor="hover"><span class="when">Aug 2020</span><span class="xtitle">We Share We Care CSR Program<span class="org">Volunteer</span></span><span class="plus">+</span></summary>
           <p>Raised hygiene awareness among children in rural areas and cleaned up the school environment.</p>
         </details>
-      </div>
+        </div>
+      </details>
     </section>
 
     <!-- EDUCATION -->
@@ -142,7 +189,7 @@
         </div>
         <div class="erow">
           <span class="when">2017 — 2020</span>
-          <span class="xtitle">Academic Diploma, General English Program<span class="org">Australia Center of Education (ACE) · Listening, writing, public speaking and debate, international relations, creative and critical thinking</span></span>
+          <span class="xtitle">Academic Diploma, General English Program<span class="org">Australia Center of Education (ACE)</span></span>
         </div>
       </div>
     </section>
@@ -155,11 +202,6 @@
           <p>I'm a Solution Designer who turns messy data into dashboards people can trust. At Intellivega, I design Power BI reports, write the SQL behind them and keep Python pipelines running.</p>
           <p>When a report "looks wrong", I follow the numbers back through queries, scripts and spreadsheets until I find the real cause. I like work where being careful with the details makes a visible difference.</p>
           <p>I hold a Master's in Business Data Science and Analysis from Angelo State University, and I take on freelance Excel projects on the side. I'm open to new opportunities in data and BI.</p>
-        </div>
-        <div class="skill-list">
-          <div><h4>Languages &amp; BI</h4><p>Python · SQL · DAX · Power BI · Power Query M · Excel · VBA · Apps Script</p></div>
-          <div><h4>Databases &amp; Libraries</h4><p>MariaDB · MySQL · DBeaver · Pandas · NumPy · Scikit-learn · PyInstaller</p></div>
-          <div><h4>Tools &amp; Platforms</h4><p>REST APIs · Git · GitHub · ETL · Task Scheduler · Google Sheets · SharePoint · AWS</p></div>
         </div>
       </div>
     </section>
